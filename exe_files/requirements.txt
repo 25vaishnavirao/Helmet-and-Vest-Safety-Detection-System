@@ -1,0 +1,8 @@
+
+ultralytics==8.3.170
+streamlit==1.48.0
+opencv-python==4.12.0.88
+pyinstaller==6.15.0
+numpy==2.2.6
+PyQt5==5.15.11
+
